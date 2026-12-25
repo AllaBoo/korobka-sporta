@@ -2,4 +2,68 @@
   background-color: var(--color-accent);
   box-sizing: border-box;
   padding: var(--padding-vertical) 0 0;
+  position: relative;
+  min-height: 160px;
+}
+
+.schedule__title {
+  text-align: center;
+}
+
+.schedule__tooltip {
+  position: relative;
+  width: 300px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.4em;
+  margin: -80px var(--padding-vertical) 1rem auto;
+  background-color: var(--color-bg-light);
+  border: 2px solid #333;
+  border-radius: 40px;
+  padding: 8px 0;
+}
+
+.schedule__tooltip:before,
+.schedule__tooltip:after {
+  content: " ";
+  position: absolute;
+  background-color: inherit;
+  border: inherit;
+  border-radius: 50%;
+}
+
+.schedule__tooltip:before {
+  left: 10px;
+  bottom: -20px;
+  width: 30px;
+  height: 30px;
+}
+
+.schedule__tooltip:after {
+  width: 15px;
+  height: 15px;
+  left: 10px;
+  bottom: -30px;
+}
+
+@media (max-width: 1024px) {
+  .schedule__title {
+    text-align: left;
+    margin-left: var(--padding-vertical);
+  }
+}
+
+@media (max-width: 680px) {
+  .schedule__tooltip {
+    margin-top: -60px;
+    font-size: 14px;
+    width: 200px;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 480px) {
+  .schedule__tooltip {
+    margin-top: -10px;
+  }
 }

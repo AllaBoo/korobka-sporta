@@ -2,6 +2,10 @@ export const appTitle = 'Коробка спорта';
 export const appEmail = 'sneakspeak@inbox.ru';
 export const appAddress =
   'Московская область, город Пушкино, Ярославское шоссе, 149, 2 этаж';
+export const appLocation = {
+  latitude: 56.000702,
+  longitude: 37.8707,
+};
 export const appURL = 'https://korobkasporta.ru/';
 export const appSocialMedia = [
   {

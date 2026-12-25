@@ -18,7 +18,17 @@
     </div>
     <address class="footer__address">
       <p class="footer__title">Контакты</p>
-      <p class="">{{ address }}</p>
+      <p>{{ address }}</p>
+      <p>
+        Координаты:
+        <a
+          href="https://maps.yandex.ru/?text=
+          {{ location.latitude }}+{{ location.longitude }}"
+          class="link-text"
+        >
+          {{ location.latitude }}, {{ location.longitude }}
+        </a>
+      </p>
       <a href="mailto:{{ email }}" class="link-text">{{ email }}</a>
     </address>
   </div>

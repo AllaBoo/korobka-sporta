@@ -35,7 +35,13 @@
         [theme]="'accent'"
         [loading]="'eager'"
       ></app-social-media>
-      <app-cta></app-cta>
+      <app-cta
+        [CTAParams]="{
+          link: '#schedule',
+          label: 'Перейти к расписанию и выбору тренировки.',
+          text: 'Записаться',
+        }"
+      ></app-cta>
     </div>
   </nav>
 </details>

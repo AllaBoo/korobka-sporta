@@ -9,6 +9,7 @@ import { Events as EventsService } from '../../../../../services/events';
   styleUrl: './events-item.css',
 })
 export class EventsItem {
+  CTA = 'Смотреть';
   @Input() event?: IEvent;
   eventsService = inject(EventsService);
 }

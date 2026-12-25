@@ -1,20 +1,18 @@
 @if (event) {
   <div class="event" itemscope itemtype="http://schema.org/Event">
-    <a href="{{ event.link }}" target="_blank">
-      <picture>
-        <source
-          srcset="{{ event.image.replace('.jpg', '.webp') }}"
-          type="image/webp"
-        />
-        <img
-          loading="lazy"
-          class="event__image"
-          [src]="event.image"
-          [alt]="'Фотографии мероприятия ' + event.name + '.'"
-          [style.object-position]="event.imagePosition"
-        />
-      </picture>
-    </a>
+    <picture>
+      <source
+        srcset="{{ event.image.replace('.jpg', '.webp') }}"
+        type="image/webp"
+      />
+      <img
+        loading="lazy"
+        class="event__image"
+        [src]="event.image"
+        [alt]="'Фотографии мероприятия ' + event.name + '.'"
+        [style.object-position]="event.imagePosition"
+      />
+    </picture>
     <figure class="event__date">
       <img
         loading="lazy"
@@ -44,7 +42,7 @@
         aria-label="Открыть описание мероприятия"
         class="button button_accent button_full-wide event__cta"
       >
-        {{ event.CTA }}
+        {{ CTA }}
       </button>
     </div>
   </div>

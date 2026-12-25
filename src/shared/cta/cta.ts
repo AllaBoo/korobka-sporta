@@ -11,8 +11,8 @@ export class CTA {
   @Input() theme: 'light' | 'accent' = 'accent';
   @Input() class = '';
   @Input() CTAParams: ICTA = {
-    text: 'Записаться',
-    link: './sign-up',
-    label: 'Записаться на тренировку',
+    link: '#schedule',
+    label: 'Перейти к расписанию и выбору тренировки.',
+    text: 'Посмотреть расписание и записаться',
   };
 }
