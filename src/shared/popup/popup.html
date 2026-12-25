@@ -5,7 +5,7 @@
         class="button button_transparent popup__close"
         popovertarget="popup"
         popovertargetaction="hide"
-        aria-label="Закрыть"
+        aria-label="Закрыть."
         (click)="deselect()"
       >
         <img
@@ -17,38 +17,29 @@
           height="19"
         />
       </button>
-      <ng-container
-        *ngTemplateOutlet="popupContent.title === '' ? lead : info"
-      ></ng-container>
-      <ng-template #lead>
-        <p class="title popup__title">
-          оставь заявку и получи бонус на первую неделю занятий
-        </p>
-        <app-lead></app-lead>
-      </ng-template>
-      <ng-template #info>
-        <p class="title title_centered no-margin">{{ popupContent.title }}</p>
-        <div class="popup__conteiner">
-          <img
-            class="popup__media"
-            loading="lazy"
-            src="{{ popupContent.image }}"
-            alt="'Фотография ' + popupContent.title + '.'"
-          />
-          <div class="popup__info">
-            <p class="popup__description">{{ popupContent.description }}</p>
-            <a
-              href="{{ linkTelegram }}"
-              target="_blank"
-              title="Написать в Telegram для записи."
-              aria-label="Написать в Telegram для записи."
-              class="button button_accent button_full-wide popup__cta"
-            >
-              Записаться
-            </a>
-          </div>
+      <p class="title title_centered no-margin">{{ popupContent.title }}</p>
+      <div class="popup__conteiner">
+        <img
+          class="popup__media"
+          loading="lazy"
+          src="{{ popupContent.image }}"
+          [style.object-position]="popupContent.imagePosition"
+          [alt]="'Фотография ' + popupContent.title + '.'"
+        />
+        <div class="popup__info">
+          <p class="popup__description">{{ popupContent.description }}</p>
+          <div class="popup__description" [innerHTML]="popupContent.info"></div>
+          <a
+            href="{{ linkTelegram }}"
+            target="_blank"
+            title="Написать в Telegram для записи."
+            aria-label="Написать в Telegram для записи."
+            class="button button_accent popup__cta"
+          >
+            Записаться
+          </a>
         </div>
-      </ng-template>
+      </div>
     </div>
   </div>
 </dialog>

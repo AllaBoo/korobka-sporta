@@ -1,10 +1,7 @@
-<button
+<a
   class="button button_{{ theme }} {{ class }}"
   aria-label="{{ CTAParams.label }}"
-  popovertarget="popup"
-  popovertargetaction="show"
-  aria-haspopup="dialog"
-  aria-controls="popup"
+  [href]="CTAParams.link"
 >
   {{ CTAParams.text }}
-</button>
+</a>

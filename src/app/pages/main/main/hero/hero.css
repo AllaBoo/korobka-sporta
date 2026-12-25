@@ -151,6 +151,7 @@
     );
     background-size: 100% 100px;
   }
+}
 
 @media (max-width: 600px) {
   .hero__title {

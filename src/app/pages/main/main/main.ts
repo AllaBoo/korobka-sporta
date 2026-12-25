@@ -80,7 +80,7 @@ export class Main implements OnInit {
     const widget = this.renderer2.createElement('div') as HTMLDivElement;
     widget.setAttribute(
       'data-sportpriority-widget-id',
-      '7ec31cf52ece4796ac66c0f7f2057a13',
+      '71a182e3c5894342b4a8aa72fdd0852a',
     );
     this.renderer2.appendChild(
       this.document.getElementById('schedule'),

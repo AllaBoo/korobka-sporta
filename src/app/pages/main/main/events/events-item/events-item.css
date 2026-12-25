@@ -7,6 +7,7 @@
   flex-direction: column;
   justify-content: space-between;
 }
+
 .event__date {
   position: absolute;
   top: 0.5rem;
@@ -22,12 +23,14 @@
   gap: 4px;
   margin: 0;
 }
+
 .event__image {
   width: 100%;
   aspect-ratio: 16/9;
   object-fit: cover;
   border-radius: 20px;
 }
+
 .event__content {
   padding: 0 14px 1rem;
   color: var(--color-darkest);
@@ -35,6 +38,7 @@
   display: flex;
   flex-direction: column;
 }
+
 .event__title {
   font-family: Tilda Sans;
   font-size: 20px;
@@ -43,6 +47,7 @@
   flex-grow: 1;
   min-height: 2.625rem;
 }
+
 .event__description {
   font-family: Tilda Sans VF;
   font-size: 1rem;
@@ -50,15 +55,18 @@
   margin: 0.5rem 0 1 rem;
   max-width: 95%;
 }
+
 .event__cta {
   justify-self: flex-end;
 }
+
 .trankate {
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
 @media (max-width: 576px) {
   .event__title {
     min-height: unset;
